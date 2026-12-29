@@ -16,8 +16,11 @@ h1{margin:0;max-width:20em;font-size:clamp(28px,4.2vw,56px);line-height:1.25;col
 .info b{color:var(--cyan)}
 h2{margin:0 0 18px;font-size:clamp(20px,2.2vw,28px);letter-spacing:.18em;color:var(--cyan)}
 .cards{display:grid;gap:14px;width:100%;max-width:560px;text-shadow:none}
-.card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:16px 20px;text-align:left;text-decoration:none;border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(6px);transition:border-color .15s,background .15s}
-.card:hover{border-color:var(--cyan);background:rgba(20,50,110,.55)}
+.card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:16px 20px;text-align:left;text-decoration:none;border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(6px);transition:transform .18s ease,box-shadow .18s ease,border-color .18s,background .18s}
+/* HOVER: the sang len, noi len, co neon xanh duong phia duoi */
+.card:hover,.card:focus-visible{transform:translateY(-5px);border-color:#4d8dff;background:rgba(24,62,140,.62);box-shadow:0 0 0 1px rgba(77,141,255,.9),0 10px 22px -4px rgba(45,125,255,.8),0 20px 46px -8px rgba(45,125,255,.55)}
+.card:hover .t,.card:focus-visible .t{color:#fff}
+.card:hover .n,.card:focus-visible .n{box-shadow:0 0 16px rgba(77,141,255,.95)}
 .n{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;font-size:22px;font-weight:700;color:var(--navy);background:var(--cyan)}
 .t{display:block;font-size:clamp(18px,1.9vw,22px);font-weight:600}
 .d{display:block;font-size:15px;opacity:.8}
@@ -33,4 +36,4 @@ h2{margin:0 0 18px;font-size:clamp(20px,2.2vw,28px);letter-spacing:.18em;color:v
 .facts dt{font-weight:600;color:var(--cyan)}.facts dd{margin:0}
 .panel{padding:20px 24px;border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(6px)}
 
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.card:hover,.card:focus-visible{transform:none}}

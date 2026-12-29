@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sản phẩm số - Portfolio của Phạm Phú Quang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+.page{max-width:980px}
+.lead{margin:6px 0 0;opacity:.85}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 20px}
+.tab,.btn{font:inherit;font-size:16px;color:var(--ink);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:8px 18px;cursor:pointer;backdrop-filter:blur(6px);transition:border-color .15s,background .15s}
+.tab:hover,.btn:hover{border-color:var(--cyan)}
+.tab[aria-current="true"]{background:var(--cyan);border-color:var(--cyan);color:var(--navy);font-weight:600}
+.slide h2{margin:0 0 14px}
+.figure{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.figure.missing{display:none}
+.slot{display:none;place-items:center;min-height:260px;padding:28px;text-align:center;border:2px dashed var(--line);border-radius:14px;background:var(--glass);opacity:.85}
+.figure.missing + .slot,.video.empty{display:grid}
+.video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video.empty{place-items:center;background:var(--glass);border:2px dashed var(--line);opacity:.85}
+.slide h3{margin:34px 0 10px;font-size:clamp(20px,2.3vw,26px);color:var(--cyan)}
+.slide h3.big{margin-top:6px;font-size:clamp(22px,3vw,34px);line-height:1.3;color:var(--ink)}
+.slide p,.slide li{font-size:17px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:6px}
+.step{padding-top:10px;border-top:3px solid var(--cyan)}
+.step .num{font-size:14px;opacity:.75}
+.step h4{margin:2px 0 8px;font-size:19px}
+.step ul{margin:0;padding-left:20px}.step li{margin:0 0 8px}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(6px)}
+.members{width:100%;border-collapse:collapse;font-size:17px}
+.members th,.members td{padding:11px 16px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.members th{background:rgba(127,224,255,.22);color:var(--cyan);font-weight:600}
+.members tr:last-child td{border-bottom:0}
+.members td:first-child,.members th:first-child{width:64px;text-align:center}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.detail{margin:18px 0 0}
+.detail a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(127,224,255,.5)}
+.detail a:hover{color:#fff;border-bottom-color:#fff}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}
+#count{opacity:.8}
+.credit{margin-top:56px;font-size:14px;opacity:.7}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="veil"></div>
+<main class="page">
+  <a class="back" href="../">‹ Quay lại mục lục</a>
+  <h1>3. Sản phẩm số</h1>
+  <p class="lead">Infographic và video dự án nhóm.</p>
+
+  <nav class="tabs" aria-label="Chọn slide">
+    <button class="tab" type="button">1. Infographic Bài 5</button>
+    <button class="tab" type="button">2. Infographic Bài 6</button>
+    <button class="tab" type="button">3. Video Dự án Nhóm</button>
+  </nav>
+
+  <!-- SLIDE 1: dat anh vao thu muc assets voi ten infographic-bai5.jpg (hoac .png / .webp), khong can sua code -->
+  <section class="slide" aria-label="Slide 1">
+    <h2>Infographic Bài 5</h2>
+    <img class="figure" src="../assets/infographic-bai5.jpg" alt="Infographic Bài 5">
+    <div class="slot">Infographic Bài 5 sẽ được cập nhật.</div>
+    <p class="detail"><b>Chi tiết bài làm tại đây:</b> <a href="https://app.notion.com/p/B-i-5-S-ng-t-o-n-i-dung-s-43a287ffe64c816c92c8d7d0d9bdaf70" target="_blank" rel="noopener">Bài 5 - Sáng tạo nội dung số ↗</a></p>
+  </section>
+
+  <!-- SLIDE 2: dat anh vao thu muc assets voi ten infographic-bai6.jpg (hoac .png / .webp) -->
+  <section class="slide" aria-label="Slide 2" hidden>
+    <h2>Infographic Bài 6</h2>
+    <img class="figure" src="../assets/infographic-bai6.jpg" alt="Infographic Bài 6">
+    <div class="slot">Infographic Bài 6 sẽ được cập nhật.</div>
+    <p class="detail"><b>Chi tiết bài làm tại đây:</b> <a href="https://app.notion.com/p/B-i-6-An-to-n-v-li-m-ch-nh-h-c-thu-t-trong-m-i-tr-ng-s-43a287ffe64c81299e73d81da41346b4" target="_blank" rel="noopener">Bài 6 - An toàn và liêm chính học thuật trong môi trường số ↗</a></p>
+  </section>
+
+  <!-- SLIDE 3: dan link video vao bien VIDEO_URL o cuoi file -->
+  <section class="slide" aria-label="Slide 3" hidden>
+    <h2>Video Dự án Nhóm</h2>
+
+    <h3 class="big">Thông tin bài tập nhóm giữa kỳ: Hành trình khám phá AI và Công nghệ số trong lĩnh vực chuyên ngành</h3>
+    <p>Bạn đã sẵn sàng để ứng dụng những kiến thức đã học vào thực tiễn chưa? Bài tập nhóm này là cơ hội để các bạn đi sâu vào lĩnh vực chuyên ngành của mình, khám phá những tiềm năng đột phá của AI và công nghệ số. Bằng cách kết hợp giữa tư duy phản biện, sáng tạo nội dung số và tinh thần đồng đội, các bạn sẽ tạo ra một sản phẩm video độc đáo, không chỉ thể hiện sự am hiểu kiến thức mà còn rèn luyện những kỹ năng thiết yếu cho kỷ nguyên số.</p>
+
+    <h3>Mục tiêu</h3>
+    <p>Mục tiêu của bài tập này là giúp sinh viên củng cố kiến thức từ bài 1 đến bài 5 của giáo trình bằng cách áp dụng các công nghệ số và AI vào các ngành học cụ thể. Qua đó, sinh viên sẽ trau dồi các kỹ năng mềm quan trọng như làm việc nhóm, tư duy phản biện, sáng tạo nội dung và thuyết trình.</p>
+
+    <h3>I. Các bước thực hiện</h3>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h4>Lập nhóm và chọn lĩnh vực</h4>
+        <ul>
+          <li>Lập nhóm theo danh sách phân nhóm (xem DANH SÁCH SINH VIÊN, NHÓM SINH VIÊN trên đầu cây nội dung).</li>
+          <li>Các nhóm sẽ chọn một trong các lĩnh vực chuyên ngành sau để nghiên cứu: <b><i>Khoa học tự nhiên &amp; Kỹ thuật - Công nghệ; Khoa học Xã hội – Nhân văn và Nghệ thuật; Ngoại ngữ và Giáo dục; Kinh tế và Luật; Khoa học sức khỏe và Sự sống.</i></b></li>
+        </ul></div>
+      <div class="step"><div class="num">02</div><h4>Nghiên cứu và lên ý tưởng</h4>
+        <ul>
+          <li>Mỗi nhóm sẽ nghiên cứu về các ứng dụng của AI và công nghệ số trong lĩnh vực đã chọn (<b><i>Tham khảo giáo trình chương 7 để có thêm ý tưởng</i></b>).</li>
+          <li>Sử dụng các công cụ AI như ChatGPT, Gemini, hoặc Copilot để lên ý tưởng, tìm kiếm thông tin, và xây dựng dàn ý cho nội dung thuyết trình.</li>
+        </ul></div>
+      <div class="step"><div class="num">03</div><h4>Sáng tạo sản phẩm video</h4>
+        <ul>
+          <li>Nhóm sẽ tạo một video thuyết trình để trình bày về các ứng dụng của AI và công nghệ số trong lĩnh vực đã chọn.</li>
+          <li>Video phải thể hiện được sự sáng tạo và ứng dụng thực tế của kiến thức đã học.</li>
+        </ul></div>
+    </div>
+
+    <h3>II. Kết quả</h3>
+    <div class="video empty" id="video"><span>Video dự án nhóm sẽ được cập nhật.</span></div>
+
+    <h3>III. Thông tin nhóm</h3>
+    <div class="table-wrap">
+      <table class="members">
+        <thead><tr><th scope="col">STT</th><th scope="col">Mã sinh viên</th><th scope="col">Họ và tên</th><th scope="col">Vai trò</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>26000338</td><td>Phạm Phú Quang</td><td>Trưởng nhóm</td></tr>
+          <tr><td>2</td><td>26000054</td><td>Nguyễn Hoàng Sơn</td><td>Thư ký</td></tr>
+          <tr><td>3</td><td>26000053</td><td>Đào Thanh Sơn</td><td>Thành viên</td></tr>
+          <tr><td>4</td><td>26000340</td><td>Trần Minh Quang</td><td>Thành viên</td></tr>
+          <tr><td>5</td><td>26000339</td><td>Phạm Việt Quang</td><td>Thành viên</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="controls">
+    <button class="btn" id="prev" type="button" aria-label="Slide trước">‹ Trước</button>
+    <span id="count" aria-live="polite"></span>
+    <button class="btn" id="next" type="button" aria-label="Slide sau">Sau ›</button>
+  </div>
+
+  <p class="credit">Ảnh nền: iStock (mã ảnh 966248982), istockphoto.com.<br>Website được xây dựng với sự hỗ trợ của AI (Claude).</p>
+</main>
+
+<script>
+/* DAN LINK VIDEO VAO DAY. YouTube: "https://www.youtube.com/embed/MA_VIDEO"
+   Google Drive: "https://drive.google.com/file/d/MA_FILE/preview" */
+const VIDEO_URL = "https://www.youtube.com/embed/rVNT5Z_kONE";
+
+const slides = [...document.querySelectorAll('.slide')];
+const tabs = [...document.querySelectorAll('.tab')];
+const count = document.getElementById('count');
+let cur = 0;
+function show(n){
+  cur = (n + slides.length) % slides.length;
+  slides.forEach((s,k) => s.hidden = k !== cur);
+  tabs.forEach((t,k) => t.setAttribute('aria-current', k === cur));
+  count.textContent = (cur + 1) + ' / ' + slides.length;
+}
+tabs.forEach((t,k) => t.addEventListener('click', () => show(k)));
+document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+document.getElementById('next').addEventListener('click', () => show(cur + 1));
+addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') show(cur - 1);
+  if (e.key === 'ArrowRight') show(cur + 1);
+});
+show(0);
+
+/* Anh: thu .jpg, roi .png, roi .webp; khong co thi hien khung cho */
+document.querySelectorAll('.figure').forEach(img => {
+  const exts = ['png','webp'];
+  img.addEventListener('error', () => {
+    const e = exts.shift();
+    if (e) img.src = img.src.replace(/\.\w+$/, '.' + e);
+    else img.classList.add('missing');
+  });
+  if (img.complete && img.naturalWidth === 0) img.dispatchEvent(new Event('error'));
+});
+
+if (VIDEO_URL) {
+  const v = document.getElementById('video');
+  v.className = 'video';
+  v.innerHTML = '<iframe src="' + VIDEO_URL + '" title="Video dự án nhóm" allowfullscreen loading="lazy"></iframe>';
+}
+</script>
+</body>
+</html>
